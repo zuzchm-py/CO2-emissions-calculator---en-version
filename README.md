@@ -1,38 +1,41 @@
-## Co robi ten projekt?
-> Ten projekt to kalkulator emisji Co2 samochodu zaimplementowany w stronie internetowej ciekawie estetycznego wyglądu. Użytkownik podaje przejechany dystans (w kilometrach), typ paliwa który używa samochód i zużycie paliwa (podane w L/100km). Z tymi danymi, kod liczy całkowitą wartość emisji Co2 samochodu i podaje użytkownikowi wynik w kilogramach. Jeśli wynik będzie dobry, Użytkownik dostanie jedynie wynik. Jeśli będzie on średnio dobry, Użytkownik dostanie także przydatne wskazówki po to żeby ograniczyć czas spędzany w samochodzie. Jeśli wynik będzie wysoki, strona poinformuje Użytkownika o plusach zmiany samochodu na elektrycznego. Autorem tego projektu jestem ja, Zuzanna Chmielowska ;)
+## What does this project do?
+> This project is a car CO2 emissions calculator implemented on a website with an attractive design. The user enters the distance travelled (in kilometres), the type of fuel the car uses and the fuel consumption (given in L/100km). Using this data, the code calculates the car’s total CO2 emissions and displays the result to the user in kilograms. If the result is good, the user will only see the result. If it is moderately good, the user will also receive useful tips on how to reduce the time spent in the car. If the result is bad, the website will inform the user about the benefits of switching to an electric car. I, Zuzanna Chmielowska, am the author of this project ;)
 
-## Jaki jest cel tego projektu?
-> Projekt ma jako cel uświadomienie kierowcy samochodu śladu węglowym jego samochodu. Może się ten wynik wydawać mały na skale światową, ale trzeba też pomyśleć "A co jakby każdy miał duży ślad węglowy i się tym nie przejmował?". Jeśli taka by była sytuacja to już łatwo się domyślić jaka byłaby średnia śladu węglowego na świecie: Strasznie wysoka. Dlatego każdy mały gest ma znaczenie, i jeśli każdy zrobi swój gest to na pewno będzie lepiej.
+<img width="1919" height="831" alt="Zrzut ekranu 2026-06-10 182729" src="https://github.com/user-attachments/assets/c737b32f-5e1c-4278-81a0-403d20f02c7e" />
 
-## Jakie są jego cechy?
-> Większość kalkulatorów emisji Co2 wymaga dokładnych miar przejechanego dystansu, spalania paliwa, itd. Ten kalkulator to całkowicie inna bajka. Nie muszisz się przejmować jeśli nie pamiętasz dokładnie wszystkich potrzebnych liczb, możesz wybrać reprezentacyjne wartośći żeby wyznaczyć przedział w którym ta wartość się znajduję. Jeżeli jednak wolisz wprowadzić dokładne wartości, niedługo będzie ta funkcja dostępna ;)
+## What is the purpose of this project?
+> The aim of the project is to make car drivers aware of their vehicle’s carbon footprint. This figure might seem small on a global scale, but we also need to consider: ‘What if everyone had a large carbon footprint and didn’t care?’ If that were the case, it’s easy to imagine what the average global carbon footprint would be: incredibly high. That’s why every small gesture matters, and if everyone makes their own contribution, things will certainly improve.
 
-## Przykład końcowego wyniku:
-Przykład niskiego wyniku:
-<img width="953" height="435" alt="Zrzut ekranu 2025-08-08 182926" src="https://github.com/user-attachments/assets/0533b5eb-cbd4-4508-ae15-cbe056f78da3" />
+## And what are it's pros?
+> Most CO2 emissions calculators require precise measurements of distance travelled, fuel consumption, etc. This calculator is a completely different story. You don’t need to worry if you can’t remember all the exact figures; you can select representative values to determine the range within which the actual value falls. However, if you prefer to enter exact values, this feature will be available soon ;)
 
-Przykład średniego wyniku:
-<img width="941" height="435" alt="Zrzut ekranu 2025-08-08 182501" src="https://github.com/user-attachments/assets/9444dbf5-8a5a-49c1-b76e-0dcf64fb2ac5" />
-<img width="946" height="131" alt="Zrzut ekranu 2025-08-08 182728" src="https://github.com/user-attachments/assets/cf97d88b-eb2b-416d-847d-ebd80ae43335" />
+## Examples of the final result:
+Example of a good result:
+<img width="1919" height="826" alt="Zrzut ekranu 2026-06-10 182953" src="https://github.com/user-attachments/assets/b9043f72-77d3-4345-84b1-465364330ccb" />
 
-Przykład wysokiego wyniku:
-<img width="940" height="434" alt="Zrzut ekranu 2025-08-08 182829" src="https://github.com/user-attachments/assets/16b7379f-038b-4716-a13c-7965e4541bdf" />
-<img width="947" height="227" alt="Zrzut ekranu 2025-08-08 182845" src="https://github.com/user-attachments/assets/4e1e5946-80c6-4997-9143-d87caaa13b93" />
+Example of a moderately good result:
+<img width="1919" height="831" alt="Zrzut ekranu 2026-06-10 183025" src="https://github.com/user-attachments/assets/1293d80c-3970-4dbc-98aa-f4183b442aec" />
+<img width="1919" height="833" alt="Zrzut ekranu 2026-06-10 183036" src="https://github.com/user-attachments/assets/4be0bf15-181d-4ad6-b09b-0fba37d3a0d2" />
 
-## Jak skożystać z kalkulatora:
-Najpierw musisz wybrać przejechany dystans
-<img width="941" height="377" alt="Zrzut ekranu 2025-08-08 182342" src="https://github.com/user-attachments/assets/19ee86bb-c3f7-4b73-9658-a43242cc5e07" />
+Example of a bad result:
+<img width="1919" height="842" alt="Zrzut ekranu 2026-06-10 183051" src="https://github.com/user-attachments/assets/01b9e564-facd-4468-8dec-b3de01226497" />
+<img width="1919" height="832" alt="Zrzut ekranu 2026-06-10 183117" src="https://github.com/user-attachments/assets/6ee2174c-5575-4d82-96e4-ff86753cda63" />
 
-Póżniej typ paliwa
-<img width="944" height="376" alt="Zrzut ekranu 2025-08-08 182411" src="https://github.com/user-attachments/assets/942c5dc0-06e1-406f-bc05-f1189da2a9e5" />
+## How to use the calculator:
+First, you need to select the distance travelled
+<img width="1906" height="829" alt="Zrzut ekranu 2026-06-10 182749" src="https://github.com/user-attachments/assets/d7312ce3-aa68-4504-9a81-8fdf23045ddc" />
 
-A na koniec zużycie paliwa
-<img width="941" height="380" alt="Zrzut ekranu 2025-08-08 182437" src="https://github.com/user-attachments/assets/0698e408-10d3-4c0e-80d6-757ef54725d1" />
+Fuel type
+<img width="1919" height="836" alt="Zrzut ekranu 2026-06-10 182827" src="https://github.com/user-attachments/assets/3213409a-56a6-432a-acbd-1069ebf9573d" />
+
+And finally, fuel consumption
+<img width="1919" height="831" alt="Zrzut ekranu 2026-06-10 182844" src="https://github.com/user-attachments/assets/f2ede49c-e2ca-42a5-a5ff-8815a2770e12" />
 
 Et voilà!
-<img width="957" height="355" alt="image" src="https://github.com/user-attachments/assets/e0701a28-57d4-4d45-9c41-e3f7242e2bf2" />
-(Wyświetlona strona zależy od wyniku)
+<img width="1919" height="826" alt="Zrzut ekranu 2026-06-10 182953" src="https://github.com/user-attachments/assets/49940011-8f22-4760-9f70-ad23e67d286d" />
+
+(The page displayed depends on the result)
 
 ## Feedback:
-> Jeśli będziesz miał jakieś trudnosći z instalacją projektu, znajdziesz jakiś bład, lub zechcesz się ze mną skontaktować napisz mi maila!
-> Mój adres e-mail: teneryfki@gmail.com
+> If you have any trouble installing the project, find any errors, or would like to get in touch with me, please send me an email!
+> My e-mail adress: teneryfki@gmail.com
