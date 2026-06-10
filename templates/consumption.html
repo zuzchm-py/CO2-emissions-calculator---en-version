@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta
+    name="viewport"
+    content="width=consumption-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0"
+  >
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <link rel="stylesheet" href="../static/css/style.css">
+  <title>CO2 emissions calculator</title>
+</head>
+<body>
+  <header class="header">
+    <div class="header__text">
+      <h1>Calculate your car's emissions!</h1>
+      <p>Show some initiative and tackle the problem of air pollution!</p>
+    </div>
+  </header>
+  <main>
+    {% block content %}
+    <h2 class="main__title">Please provide the fuel consumption:</h2>
+    <ul class="list" id="list">
+      <li class="list__item">
+        <a href="{{gas}}/1"> 
+          <img class="item__img" src="../static/img/fuel gauge.png" alt="fuelgauge">
+          <span>5L/100km or more</span></a>
+      </li>
+      <li class="list__item">
+        <a href="{{gas}}/2"> 
+          <img class="item__img" src="../static/img/fuel gauge.png" alt="fuelgauge">
+          <span>around 8L/100km</span></a>
+      </li>
+      <li class="list__item">
+        <a href="{{gas}}/3"> 
+          <img class="item__img" src="../static/img/fuel gauge.png" alt="fuelgauge">
+          <span>10L/100km or more</span></a>
+      </li>
+      <li class="list__item">
+        <a href="{{gas}}/4"> 
+          <img class="item__img" src="../static/img/EV2.png" alt="fuelgauge">
+          <span>Electric or Plug-in Hybrid</span></a>
+      </li>
+    </ul>
+    {% endblock %}
+  </main>
+  <footer>
+Contact us: teneryfki@gmail.com
+  </footer>
+</body>
+</html>

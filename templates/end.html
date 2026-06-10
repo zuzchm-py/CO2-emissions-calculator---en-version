@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta
+    name="viewport"
+    content="width=consumption-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0"
+  >
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <link rel="stylesheet" href="../../static/css/style.css"> 
+  <title>CO2 emissions calculator</title>
+</head>
+<body>
+  <main>
+    {% block content %}
+    <h3>fbeuwrhfuierhfuerifhuierhfiurehfiuerggggtr7errfuh8eruf8ewrudfsssssssssssssssssssssssssssssssssssssssssssss
+    </h3>
+    <h2 class="main__title main__title--margin">CO2 Emissions of Your Vehicle:</h2>
+    <div class="main__rez" id="end">
+        {%if result < 29.0%}
+        <img class="rez__img" src="../../static/img/good.png" alt="">
+        <span>Your result: {{result}} kg</span>
+        <span>Your car is exceptionally environmentally friendly!</span>
+        
+        {%elif result >= 29.0  and result < 97 %}
+        <img class="rez__img" src="../../static/img/medium.png" alt="">
+        <span>Your result: {{result}} kg</span>
+        <span>Your car is moderately environmentally friendly!</span>
+        <span>Driving fewer kilometers means fewer emissions.</span>
+        <h3> fbeuwrhfuierhfuerifhuierhfiurehfiuerggggtr7errfuh8eruf8ewrudfsssssssssssssssssssssssssssssssssssssssssssss </h3>
+        <span>Here are a few tips to reduce the time spent driving:</span>
+        <ul>
+          <li>- Walk or ride a bike when you can.</li>
+          <li>- Use bike-sharing programs if they are available in your city.</li>
+          <li>- If possible, use public transportation.</li>
+          <li>- Travel together with friends instead of driving alone.</li>
+          <li>- Use carpooling services.</li>
+          <li>- If your grocery store is near other places you need to visit, do all errands at once.</li>
+          <li>- Work remotely from home if your job allows it.</li>
+        </ul>
+        
+        {%elif result >= 97%}
+        <img class="rez__img" src="..\..\static\img\bad.png" alt="">
+        <span>Your result: {{result}} kg</span>
+        <span>Your car's CO2 emissions are very high!</span>
+        <span>If you use a diesel or gasoline car, it might be worth considering a change.</span>
+        <h3> fbeuwrhfuierhfuerifhuierhfiurehfiuerggggtr7errfuh8eruf8ewrudfsssssssssssssssssssssssssssssssssssssssssssss </h3>
+        <span>Here are a few advantages of electric cars:</span>
+        <ol>
+          <li>Zero Emissions: Electric cars produce no direct emissions, helping to combat air pollution and reduce greenhouse gas emissions.</li>
+          <li>Energy Efficiency: Electric vehicles convert over 60% of the electrical energy from the grid to power at the wheels, while conventional gasoline vehicles only convert about 20% of the energy stored in gasoline.</li>
+          <li>Lower Maintenance Costs: Charging an electric vehicle can be cheaper than filling up a gas tank, and electric vehicles have fewer moving parts, resulting in lower maintenance costs.</li>
+          <li>Quiet Operation: Electric vehicles are significantly quieter than traditional vehicles, contributing to reduced noise pollution in our communities.</li>
+          <li>Renewable Energy Integration: Electric vehicles charged with renewable energy sources like solar or wind power can be truly environmentally friendly, making them a sustainable choice.</li>
+          <li>Incentives: Many governments offer tax credits, rebates, and other incentives for purchasing electric vehicles, making them more accessible.
+          <li>Innovative Technology: Electric vehicles are often equipped with the latest technologies, including advanced safety features.</li>
+        </ol>
+        {%endif%}
+    </div>
+    {% endblock %}
+  </main>
+  <footer>
+Contact us: teneryfki@gmail.com
+  </footer>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta
+    name="viewport"
+    content="width=consumption-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0"
+  >
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <link rel="stylesheet" href="../static/css/style.css">
+  <title>CO2 emissions calculator</title>
+</head>
+<body>
+  <header class="header">
+    <div class="header__text">
+      <h1>Calculate your car's emissions!</h1>
+      <p>Show some initiative and tackle the problem of air pollution!</p>
+    </div>
+  </header>
+  <main>
+    {% block content %}
+    <h2 class="main__title">How many kilometers did your car travel?</h2>
+    <ul class="list">
+      <li class="list__item">
+        <a href="/1">
+        <img class="item__img" src="../static/img/car.png" alt="car">
+        <span>150 km or less</span></a>
+      </li>
+      <li class="list__item">
+        <a href="/2">
+        <img class="item__img" src="../static/img/car.png" alt="car">
+        <span>500 km</span></a>
+      </li>
+      <li class="list__item">
+        <a href="/3">
+        <img class="item__img" src="../static/img/car.png" alt="car">
+        <span>1000 km or more</span></a>
+      </li>
+    </ul>
+    {% endblock %}
+  </main>
+  <footer>
+Contact us: teneryfki@gmail.com
+  </footer>
+</body>
+</html>
